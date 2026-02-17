@@ -1,0 +1,18 @@
+# Binaries
+/picodroid
+
+# Configuration
+.env
+
+# Local Data & History
+memory/*
+!memory/.gitkeep
+
+# Temporary Files
+*.xml
+*.log
+*.zip
+
+# OS Files
+.DS_Store
+Thumbs.db
